@@ -11,7 +11,7 @@ namespace Forge.Security.Jwt.Service.Validations
         /// <param name="name">The name of the options instance being validated.</param>
         /// <param name="options">The options instance.</param>
         /// <returns>The <see cref="T:Microsoft.Extensions.Options.ValidateOptionsResult">ValidateOptionsResult</see> result.</returns>
-        public ValidateOptionsResult Validate(string name, JwtTokenConfiguration options)
+        public ValidateOptionsResult Validate(string? name, JwtTokenConfiguration options)
         {
             List<string> errors = new List<string>();
 

@@ -41,7 +41,7 @@ namespace Forge.Security.Jwt.Service
         /// <param name="jwtTokenConfig">The JWT token configuration.</param>
         /// <param name="tokenStorage">The JWT token persistence storage.</param>
         public JwtManagementService(IOptions<JwtTokenConfiguration> jwtTokenConfig, IStorage<JwtRefreshToken> tokenStorage)
-            : this(jwtTokenConfig?.Value, tokenStorage)
+            : this((jwtTokenConfig ?? throw new ArgumentNullException(nameof(jwtTokenConfig))).Value, tokenStorage)
         {
         }
 
